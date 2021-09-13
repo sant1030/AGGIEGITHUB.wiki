@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.texasamhotelcc.com%2Fcollege_station_activities%2Ftexas_a_m_university%2Faggie_athletics%2Ftamu_football_gameday%2F&psig=AOvVaw3GTvBRg8y2ul0WFSvYMon1&ust=1631655665290000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCOj1oJn4_PICFQAAAAAdAAAAABAK)
+![](https://en.wikipedia.org/wiki/File:Corps_of_Cadets_in_Block_T_16_Nov_2019.jpg)
