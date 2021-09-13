@@ -1,0 +1,1 @@
+![student section](https://www.google.com/url?sa=i&url=http%3A%2F%2Fwww.thebatt.com%2Fsports%2Fwhy-a-m-isn-t-playing-texas%2Farticle_0e95374c-ad90-11e9-bbde-5333f0cd2c60.html&psig=AOvVaw3GTvBRg8y2ul0WFSvYMon1&ust=1631655665290000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCOj1oJn4_PICFQAAAAAdAAAAABAD)
